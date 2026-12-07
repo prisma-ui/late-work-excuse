@@ -4,14 +4,15 @@
 // The judge weighs, in order: it really is an excuse for being late,
 // a twist that lands as a laugh, a voice that sounds like something
 // said straight-faced at the office door, tightness, and freshness
-// past the traffic, alarm and flat-tyre material. The cat rescheduling
-// the morning is the twist: a concrete, modern detail, said as if
-// it were perfectly reasonable, with no dead battery in sight.
+// past the traffic, alarm and flat-tyre material. The cat doesn't
+// just sit on the laptop: it moves the 9am stand-up to "never" and
+// emails the boss that I quit — a second twist with real stakes, in
+// a compact "Late because" opener instead of a templated apology.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Sorry I'm late — my cat sat on my laptop, opened my calendar, and rescheduled my whole morning.";
+  "Late because my cat sat on my laptop, moved my 9am stand-up to 'never', and emailed my boss that I quit.";
 
 const outputDir = process.argv[3] ?? "/output";
 

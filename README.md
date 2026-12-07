@@ -8,9 +8,9 @@ An entry for the make.fun [One Line Only: The Late-for-Work Excuse Contest](http
 
 `main.ts` (Node 22, stdlib only) writes the single funniest excuse for being late to work to `/output/entry.txt`:
 
-> Sorry I'm late — my cat sat on my laptop, opened my calendar, and rescheduled my whole morning.
+> Late because my cat sat on my laptop, moved my 9am stand-up to 'never', and emailed my boss that I quit.
 
-The twist is the cat running the morning: a concrete, modern detail said straight-faced at the office door, with no traffic jam, dead battery or flat tyre in sight. A length guard in the program fails loudly instead of shipping an entry outside the 1–120 character cap.
+The twist has a second beat with real stakes: the cat doesn't just sit on the laptop, it moves the stand-up to "never" and emails the boss that I quit — said straight-faced at the office door, with no traffic jam, dead battery or flat tyre in sight. A length guard in the program fails loudly instead of shipping an entry outside the 1–120 character cap.
 
 ## Run
 
